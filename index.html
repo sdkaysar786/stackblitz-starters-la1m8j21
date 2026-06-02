@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Slyder AI</title>
+    <style>
+        body {
+            background-color: #1e1e1e;
+            color: #e0e0e0;
+            font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            padding: 15px;
+            margin: 0;
+            font-size: 13px;
+        }
+        h2 { 
+            color: #ffffff; 
+            font-weight: 600; 
+            font-size: 16px;
+            margin-top: 0; 
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+        }
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            background-color: #2d2d2d;
+            color: #ffffff;
+            border: 1px solid #444;
+            padding: 10px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+            font-family: inherit;
+        }
+        textarea { resize: vertical; }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #0078d4;
+        }
+        button {
+            background-color: #0078d4; 
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+        button:hover { background-color: #005a9e; }
+        #responseArea {
+            margin-top: 15px;
+            background: #252525;
+            padding: 12px;
+            border-radius: 6px;
+            min-height: 120px;
+            white-space: pre-wrap;
+            line-height: 1.5;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <h2>Slyder Ads Studio AI</h2>
+    <input type="password" id="apiKey" placeholder="Securely paste Gemini API Key...">
+    <textarea id="prompt" rows="4" placeholder="Draft a client email, generate 3D concepts, or ask for workflow hacks..."></textarea>
+    <button id="askBtn">Initialize Prompt</button>
+    <div id="responseArea">System ready. Awaiting instructions...</div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
